@@ -16,3 +16,4 @@
 ## union without member?
 
 ## union without using define
+https://repl.it/@cdra0624/write-union-without-define
