@@ -4,14 +4,14 @@
 - num-list
 - member? without define
 - union without member?
-- union without define
+- union without using define
 
 ## reverse*
 
 
 ## num-list
 
-## member? without define
+## member? without using define
 
 ## union without member?
 
