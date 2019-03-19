@@ -6,17 +6,17 @@
 - union without member?
 - union without using define
 
-## reverse*
+## 1. reverse*
 https://repl.it/@cdra0624/write-reverse-star
 
-## num-list
+## 2. num-list
 https://repl.it/@cdra0624/num-list
 
-## member? without using define
+## 3. member? without using define
 https://repl.it/@cdra0624/member-without-define
 
-## union without member?
+## 4. union without member?
 https://repl.it/@cdra0624/write-union-without-member
 
-## union without using define
+## 5. union without using define
 https://repl.it/@cdra0624/write-union-without-define
